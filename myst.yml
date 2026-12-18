@@ -1,0 +1,17 @@
+version: 1
+project:
+  title: "The Maths of Predators and Prey"
+  authors:
+    - name: John Butler
+  toc:
+    - file: index.md
+    - file: 01_hares_and_lynx_data.md
+    - file: 02_hares.md
+    - file: 03_lynx.md
+    - file: 04_predator_and_prey.md
+    - file: 05_deer_plants_and_wolves.md
+    - file: 06_discussion.md
+site:
+  template: book-theme
+  options:
+    logo_text: "Predator Prey"
